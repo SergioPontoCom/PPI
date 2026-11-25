@@ -16,7 +16,7 @@
     print_r($array);
 
     $i = 0;
-    for($i=0;$i<=;$i++){
+    for($i=0;$i<=0;$i++){
         echo "<li> $i $array[$i] </li>"
     }
     echo "</ul>"
